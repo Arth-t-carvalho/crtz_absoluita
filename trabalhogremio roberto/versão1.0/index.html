@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ocument</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="container cabecalho-interno">
+            <h1 class="logo">Grêmio <span>Colorado</span></h1>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="cadastro.html">Cadastro</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="agenda.html">Agenda</a>
+            </nav>
+        </div>
+    </header>
+
+    <h1>obs: o adicionar evento desse não funciona</h1>
+
+    <main class="container">
+        <section class="destaque">
+            <h2>Fique por dentro dos eventos da escola</h2>
+            <p>Festas, competições, passeios e muito mais — tudo em um só lugar. Cadastre-se e receba novidades.</p>
+            <a class="botao" href="cadastro.html">Cadastrar</a>
+        </section>
+
+        <section class="eventos" id="home-eventos">
+            <h3>Próximos eventos</h3>
+            <div id="lista-eventos" class="grade-eventos">
+                <!-- preenchido por script.js -->
+            </div>
+            <p class="pequeno">Quer ver a agenda completa? <a href="agenda.html">Abrir agenda</a>.</p>
+        </section>
+
+        <section class="galeria-destaque">
+            <h3>Galeria</h3>
+            <div class="grade-galeria" id="galeria-destaque">
+                <!-- preenchido por script.js -->
+            </div>
+            <p class="pequeno"><a href="galeria.html">Ver galeria completa</a></p>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© <span id="ano"></span> Grêmio Colorado — Pallete City</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Roboto", sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #1b1b22;
+        }
+
+        .box {
+            position: relative;
+            width: 320px;
+            padding: 40px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .box::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 15px 50px #000);
+            border-radius: 20px;
+            animation: rotating 6s linear infinite;
+            background: conic-gradient(
+                from 0deg,
+                #E5322A,
+                #CFB645,
+                #645419,
+                #E5322A
+            );
+        }
+
+        .box::after {
+            content: "";
+            position: absolute;
+            inset: 4px;
+            background: #2d2d39;
+            border-radius: 15px;
+            border: 8px solid #25252b;
+            z-index: 1;
+        }
+
+        @keyframes rotating {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .form {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        /* Oculta o formulário de cadastro por padrão */
+        .form#cadastroForm {
+            display: none;
+        }
+        
+        .form h2 {
+            color: #E5322A;
+            font-size: 20px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .form label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #CFB645;
+        }
+
+        .form input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            background: #1e1e27;
+            color: #D5D3CA;
+            font-size: 12px;
+        }
+        
+        .form button {
+            background: #E5322A;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form button:hover {
+            background: #cf2a23;
+        }
+
+        .form a {
+            color: #CFB645;
+            text-align: center;
+            font-size: 12px;
+            text-decoration: none;
+            margin-top: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <!-- Formulário de Login Padrão -->
+        <form id="loginForm" class="form">
+            <h2>Login</h2>
+            <label for="login-username">Usuário</label>
+            <input type="text" id="login-username" placeholder="Seu usuário" required>
+
+            <label for="login-password">Senha</label>
+            <input type="password" id="login-password" placeholder="Sua senha" required>
+
+            <button type="submit"><a href="menu.html">Entrar</button></a>
+            <a id="showRegister">Criar Conta</a>
+        </form>
+
+        <!-- Formulário de Cadastro -->
+        <form id="cadastroForm" class="form">
+            <h2>Cadastro</h2>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Seu nome completo" required>
+        
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="seu@email.com" required>
+        
+            <label for="turma">Turma</label>
+            <input type="text" id="turma" placeholder="Ex: 2A">
+        
+            <label for="esporte">Esporte Favorito</label>
+            <input type="text" id="esporte" placeholder="Ex: Futebol">
+        
+            <button type="submit"><a href="menu.html">Cadastrar</button></a>
+            <a id="showLogin">Voltar para Login</a>
+        </form>
+    </div>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const cadastroForm = document.getElementById('cadastroForm');
+        const showRegisterLink = document.getElementById('showRegister');
+        const showLoginLink = document.getElementById('showLogin');
+
+        // Mostra o formulário de cadastro e esconde o de login
+        showRegisterLink.addEventListener('click', () => {
+            loginForm.style.display = 'none';
+            cadastroForm.style.display = 'flex';
+        });
+
+        // Mostra o formulário de login e esconde o de cadastro
+        showLoginLink.addEventListener('click', () => {
+            cadastroForm.style.display = 'none';
+            loginForm.style.display = 'flex';
+        });
+
+        // Evento de envio para o formulário de login (apenas para demonstração)
+        loginForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            console.log('Login submetido!');
+            // Aqui você poderia adicionar a lógica de autenticação real
+        });
+
+        // Evento de envio para o formulário de cadastro (apenas para demonstração)
+        cadastroForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            console.log('Cadastro submetido!');
+            // Aqui você poderia adicionar a lógica de registro de usuário
+        });
+    </script>
+</body>
+</html>

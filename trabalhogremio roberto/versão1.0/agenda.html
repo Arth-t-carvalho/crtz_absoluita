@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agenda — Grêmio Colorado</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cabecalho">
+<div class="container cabecalho-interno">
+<h1 class="logo">Grêmio <span>Colorado</span></h1>
+<nav>
+<a href="index.html">Início</a>
+<a href="cadastro.html">Cadastro</a>
+<a href="galeria.html">Galeria</a>
+<a href="agenda.html">Agenda</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<h2>Agenda de Eventos</h2>
+
+<form id="form-evento" class="card">
+<label>Título:
+<input required type="text" id="titulo-evento" placeholder="Ex: Festa Junina">
+</label>
+<label>Descrição:
+<input type="text" id="descricao-evento" placeholder="Breve descrição">
+</label>
+<label>Data e hora:
+<input required type="datetime-local" id="data-evento">
+</label>
+<label>Local:
+<input type="text" id="local-evento" placeholder="Auditório, Quadra, Sala...">
+</label>
+<div class="form-acoes">
+<button class="botao" type="submit">Adicionar evento</button>
+<button class="botao secondary" type="button" id="limpar-eventos">Limpar todos</button>
+</div>
+</form>
+
+<section id="lista-eventos-container" class="card">
+<h3>Eventos cadastrados</h3>
+<ul id="lista-eventos"></ul>
+</section>
+</main>
+
+<footer class="rodape">
+<div class="container">
+<p>© <span id="ano4"></span> Grêmio Colorado — Pallete City</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro — Grêmio Colorado</title>
+</head>
+<body>
+<header class="cabecalho">
+<div class="container cabecalho-interno">
+<h1 class="logo">Grêmio <span>Colorado</span></h1>
+<nav>
+<a href="index.html">Início</a>
+<a href="cadastro.html">Cadastro</a>
+<a href="galeria.html">Galeria</a>
+<a href="agenda.html">Agenda</a>
+</nav>
+</div>
+</header>
+
+<h1>olha os comentarios pelo amor de deus eu to fazendo isso com sono na base de energetico musica e odio pqp</h1>
+<!--entaoooooooo blz slg na minha ideia quero colocar um select para cada turma tlgd tlgd tipo nao tem muita turma no senai entao achoo bem possivel -->
+
+<main class="container">
+<h2>Formulário de Cadastro</h2>
+<form id="form-cadastro" class="card">
+<label>Nome:
+<input required type="text" id="nome" name="nome" placeholder="nome paizao">
+</label>
+
+<label>Email:
+<input required type="email" id="email" name="email" placeholder="email do cabra">
+</label>
+
+<label>Telefone:
+<input type="tel" id="telefone" name="telefone" placeholder="55+ 17991829231">
+</label>
+
+<label>Idade:
+<input type="number" id="idade" name="idade" min="1" max="91">
+</label>
+
+<label>Turma:
+<input type="text" id="turma" name="turma" placeholder="Ex: 2A">
+</label>
+
+<label>Esporte favorito:
+<input type="text" id="esporte" name="esporte" placeholder="Ex: Futebol">
+<!--aqui seria legal por um select tmb mas n sei tem mt esporte ne sla mas acho que deixa pra escrever fica paia ne? enfim precisamos discutir isso -->
+</label>
+
+<label class="checkbox">Receber novidades?
+<div class="radios">
+<label><input type="radio" name="novidades" value="sim" checked> Sim</label>
+<label><input type="radio" name="novidades" value="nao"> Não</label>
+</div>
+</label>
+
+<div class="form-acoes">
+<button class="botao" type="submit">Cadastrar</button>
+<button class="botao secondary" type="button" id="ver-cadastros">Ver cadastros</button>
+</div>
+
+<pre id="saida-json" class="json-saida" hidden></pre>
+</form>
+
+<!--esse aqui e o hidden e a msm mecanica ue eu usei no menu do mario com algumas diferenças pensa que 
+enquanto aquele ngc exixstir vai ficar invisivel porem com j ele apareçe entendeu? achei mais pratico do que usar um 
+a href mas ai podemos conversar sobre
+-->
+
+<section id="lista-cadastros-container" class="card" hidden>
+<h3>Cadastros realizados</h3>
+<ul id="lista-cadastros"></ul>
+<button class="botao secondary" id="voltar-form">Voltar</button>
+</section>
+</main>
+
+<footer class="rodape">
+<div class="container">
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galeria — Grêmio Colorado</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cabecalho">
+<div class="container cabecalho-interno">
+<h1 class="logo">Grêmio <span>Colorado</span></h1>
+<nav>
+<a href="index.html">Início</a>
+<a href="cadastro.html">Cadastro</a>
+<a href="galeria.html">Galeria</a>
+<a href="agenda.html">Agenda</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<h2>Galeria de Imagens / Vídeos</h2>
+
+<form id="form-upload" class="card">
+<label>Adicionar imagem (PNG/JPG):
+<input type="file" id="arquivo-imagem" accept="image/*">
+</label>
+<div class="form-acoes">
+<button class="botao" id="adicionar-imagem" type="button">Adicionar</button>
+</div>
+</form>
+
+<section id="galeria" class="grade-galeria card">
+<!-- imagens carregadas por script.js -->
+</section>
+</main>
+
+<footer class="rodape">
+<div class="container">
+<p>© <span id="ano3"></span> Grêmio Colorado — Pallete City</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

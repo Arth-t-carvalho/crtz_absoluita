@@ -1,0 +1,202 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    background: #fff8f5;
+    color: #222;
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 24px
+}
+
+.cabecalho-interno {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+    /*lembra do jogo do sapo? entao isso bota um espacamento entre os ngc alinhado horizontalemtne*/
+}
+
+.logo {
+    font-size: 20px;
+    margin: 0
+}
+
+.logo span {
+    color: #c62828;
+    font-weight: 700
+}
+
+nav a {
+    margin-left: 14px;
+    text-decoration: none;
+    color: inherit
+    /*isso ai inherti significa herdar a cor do elemento pai ou seja o nav
+    ain mas pq vc so n repetiu a cor mlk o pai aprendeu isso e vou usar e fds 
+    */
+}
+
+.cabecalho {
+    background: linear-gradient(90deg, #fff, #ffecec);
+     /*esse ngc e aquele degrade de cor 
+    */
+    border-bottom: 1px solid #f2dede
+}
+
+.destaque {
+    padding: 36px 20px;
+    background: linear-gradient(180deg, #fff, #fff9f7);
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+    margin: 18px 0
+}
+
+.destaque h2 {
+    margin: 0 0 8px
+}
+
+.botao {
+    background: #c62828;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 0;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block
+}
+
+.botao.secondary {
+    background: transparent;
+    color: #c62828;
+    border: 1px solid #c62828
+}
+
+.card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    margin: 16px 0
+}
+
+label {
+    display: block;
+    margin-bottom: 8px
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+input[type=number],
+input[type=datetime-local] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #eee
+}
+
+.form-acoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px
+}
+
+.grade-eventos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    /*bom 
+    display: grid;
+    Diz que o elemento vai usar CSS Grid, ou seja, você vai organizar os filhos em linhas 
+    e colunas de forma controlada.
+     Sem isso, grid-template-columns e gap não funcionariam pensa que grid trasforma o ngc em grid e os 
+     oouros controlam 
+     agr o template coluns diz que cada grid vai coupar uma fraçao do caontiner e tem 3 */
+}
+
+.evento-card {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px dashed #f0dede
+}
+
+.grade-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.grade-galeria img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+.pequeno {
+    color: #666;
+    font-size: 14px
+}
+
+.json-saida {
+    background: #f1e6e6;
+    padding: 10px;
+    border-radius: 8px;
+    overflow: auto;
+    max-height: 220px
+        /*aqui tem uma coisa interresante o overflow n sei se vcs lembram entao vou explicar 
+       o matehsu provavelmente lembra mas o ruan e o pirra e eu que n tem m t pratica com o css
+       essas coisas mais especoificas enfim isso e pro gp usar em caso de duvida
+
+       Imagina uma caixinha no site tlgd
+
+       Essa caixinha tem um tamanho fixo (largura e altura).
+       Agora você coloca mais conteúdo do que cabe dentro dela (texto, imagem, etc).
+       O navegador precisa decidir: o que faço com esse conteúdo que “transborda”?
+
+        overflow: visible; (padrão)
+        O conteúdo vaza pra fora da caixinha.
+        É como se a caixa não tivesse tampa fica mei feinho
+
+        overflow: hidden;
+          O conteúdo que passar do limite é cortado e some da tela.
+        É como se a caixa tivesse uma tampa que tampa tudo o que sai pra fora(presta bastante atençao nesse 
+        pq vamos usar ainda nesse cosigo
+
+        overflow: scroll;
+           Aparecem barras de rolagem sempre, mesmo que o conteúdo caiba.
+        É como se a caixa tivesse um “elevador” dentro, mesmo quando não precisa.
+
+       overflow: auto;
+        Só aparecem barras de rolagem quando for necessário (se o conteúdo não couber).
+       É como se a caixa fosse inteligente: só coloca o elevador quando precisar.
+
+       isso eh para caso o numero de ngc exceda ai bota um elevador se tiver ruima a explicaçao perdao dog
+       coloquei de um jeito que eu entedi
+    */
+}
+
+.checkbox .radios {
+    display: flex;
+    gap: 10px;
+    margin-top: 6px
+        /*bhom acho que isso n precisa explicar oque tiver a classe check box vai ficar nesse pique ai 
+    pra quem n lembra oque e gap vou dar uma explicada 
+    o display felx torna esse ngc ai um container flexivel ou seja da pra mudar us ngc ou seja 
+    vai colocar os ngc lado a lado em linha ao invés de em coluna pq e o padrao do html
+    margin top e obvio espacamento da parte superior
+    */
+}
+
+.rodape {
+    border-top: 1px solid white;
+    padding: 12px 0;
+    margin-top: 24px;
+    text-align: center
+}
